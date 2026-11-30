@@ -1,0 +1,15 @@
+{
+  "unit_tests": "41 passed",
+  "leakage_test": "altering validation counts and future cover leaves all fitted parameters and predicted counts identical",
+  "independent_rmse_recalculation": "passed for all4 candidates/benchmarks",
+  "two_full_fits_identical": true,
+  "training_n": 10,
+  "validation_n": 4,
+  "fixed_initial_n": 1,
+  "future_cover_used": false,
+  "state_reset_after_initialization": false,
+  "all_counts_finite_nonnegative": true,
+  "primary_competition_bound_active": true,
+  "sensitivity_reported": true,
+  "no_response_model_index": "NaN"
+}

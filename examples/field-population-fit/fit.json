@@ -1,0 +1,106 @@
+{
+  "config": {
+    "site_id": 12,
+    "season": "Summer",
+    "first_year": 2010,
+    "last_year": 2024,
+    "train_last_year": 2020,
+    "reference_years": [
+      2010,
+      2011,
+      2012,
+      2013
+    ],
+    "heatwave_start": 2014.0,
+    "heatwave_end": 2017.0,
+    "seed": 20261130,
+    "optimizer_starts": 20,
+    "r_bounds": [
+      0.001,
+      3.0
+    ],
+    "heat_mortality_bounds": [
+      0.0,
+      10.0
+    ],
+    "competition_bounds": [
+      0.0,
+      20.0
+    ],
+    "forcing_time_assumption": "mussel survey years represented by year+0.5; zero-order hold thereafter",
+    "forecast_forcing": "no new heatwave; mussel observations after2020 excluded and last available cover held fixed",
+    "loss": "sum of squared log1p population residuals; initial condition excluded"
+  },
+  "capacity_from_pre_event_counts": 1330.25,
+  "reference_mussel_fraction": 0.4319541133295308,
+  "initial_date": "2010-06-16",
+  "initial_count": 1531.0,
+  "models": {
+    "logistic": {
+      "parameter_names": [
+        "r"
+      ],
+      "values": [
+        2.9999999999999707
+      ],
+      "training_log1p_sse": 25.85628215466809,
+      "optimizer_success": true,
+      "active_bounds": [
+        1
+      ],
+      "jacobian_condition_number": 1.0,
+      "uncertainty_note": "point estimates only; no confidence interval or causal identification claimed"
+    },
+    "heatwave": {
+      "parameter_names": [
+        "r",
+        "heat_mortality"
+      ],
+      "values": [
+        0.7336291720860314,
+        1.4514905185910174
+      ],
+      "training_log1p_sse": 5.892695154017106,
+      "optimizer_success": true,
+      "active_bounds": [
+        0,
+        0
+      ],
+      "jacobian_condition_number": 5.498969962977618,
+      "uncertainty_note": "point estimates only; no confidence interval or causal identification claimed"
+    },
+    "heatwave_competition": {
+      "parameter_names": [
+        "r",
+        "heat_mortality",
+        "competition"
+      ],
+      "values": [
+        2.6356681418685537,
+        3.088512318168712,
+        19.999999999999996
+      ],
+      "training_log1p_sse": 3.0802401719146837,
+      "optimizer_success": true,
+      "active_bounds": [
+        0,
+        0,
+        1
+      ],
+      "jacobian_condition_number": 99.68644352223936,
+      "uncertainty_note": "point estimates only; no confidence interval or causal identification claimed"
+    }
+  },
+  "training_count_observations": 10,
+  "validation_count_observations": 4,
+  "validation_counts_used_for_parameter_estimation": false,
+  "future_cover_after_training_used": false,
+  "trajectory_reset_to_later_observed_counts": false,
+  "selection": "all predefined models reported; primary model fixed as heatwave_competition",
+  "forcing_footprint": "mussel cover is from a separate site-level MARINe CBS grid, not the same38m2 kelp count plots; a proxy pressure",
+  "code_sha256": "eb595a66154c49994b2272d782b632a45acfb48f336f6ba8b6fa6aaf59d311c4",
+  "source_sha256": {
+    "data/field_postelsia/postelsia_plots.csv": "2fdfc0577628680802431ae3922ebe1657cd8c5cf773ea10955f50d31e3e47c9",
+    "data/field_postelsia/mussel_percent_cover.csv": "4bcc8c903a985e05844abc44f05bcfcb12765b1b8fa041f6e0270e282eb548ca"
+  }
+}

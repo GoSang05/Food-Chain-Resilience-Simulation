@@ -1,5 +1,7 @@
 # 실제 생태계의 교란 후 회복 연구와 하나의 회복 지수
 
+실제 개체 수를 대상으로 알고리즘을 정의·보정해 관측과 겹쳐 비교한 결과는 [field_simulation_comparison.md](field_simulation_comparison.md)에 있다. 이 문서의 단순 원자료 그래프와 별도로, 시간분할 검증과 오차 계산을 수행했다.
+
 ## 1. 실제 현장 연구
 
 ### Meunier, Hacker & Menge (2024)
