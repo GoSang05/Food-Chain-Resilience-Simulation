@@ -1,0 +1,14 @@
+{
+  "slides": 17,
+  "notes_populated": 17,
+  "main_slides": 14,
+  "qa_questions": 17,
+  "guide_pdf_pages": 8,
+  "pdf_rendering": "All 17 slides rendered and visually inspected; reference spacing corrected",
+  "slide_bounds": "all shapes within slide",
+  "values_checked_against_csv": [
+    "A 80%: 131T vs 19T",
+    "B paired CIs include zero for all three strengths",
+    "C 80%: 6T, 30.75T, 84.75T"
+  ]
+}

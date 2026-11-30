@@ -1,0 +1,22 @@
+{
+  "sources": [
+    "examples/default/results.csv",
+    "examples/default/summary.csv",
+    "examples/default/paired_B.csv",
+    "examples/default/biomass_timeseries.csv",
+    "examples/removal/results.csv"
+  ],
+  "slides": 17,
+  "main_slides": 14,
+  "recommended_seconds": 565,
+  "key_values": {
+    "a80_chain": 131.0,
+    "a80_dense": 19.0,
+    "b_mean_differences": [
+      -0.25,
+      -0.75,
+      1.25
+    ],
+    "roles80": "생산자 6.00T, 중간 30.75T, 최상위 84.75T"
+  }
+}
