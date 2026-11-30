@@ -26,12 +26,16 @@ def baseline_status(model: Model, tr: Trajectory, cfg: dict) -> dict:
             "reason": "accepted" if accepted else ("pre_disturbance_extinction" if not coexist else "nonstationary_baseline")}
 
 
-def local_eigenvalue(model: Model, b: Array) -> float:
-    """Largest real eigenvalue of finite-difference Jacobian (1/time unit)."""
+def jacobian(model: Model, b: Array) -> Array:
+    """Realized community matrix d(dB_i/dt)/dB_j, units inverse time."""
     h = 1e-6 * np.maximum(b, 0.01)
-    jac = np.column_stack([(model.rhs(0, b + np.eye(len(b))[i] * h[i]) -
+    return np.column_stack([(model.rhs(0, b + np.eye(len(b))[i] * h[i]) -
                             model.rhs(0, b - np.eye(len(b))[i] * h[i])) / (2 * h[i]) for i in range(len(b))])
-    return float(np.linalg.eigvals(jac).real.max())
+
+
+def local_eigenvalue(model: Model, b: Array) -> float:
+    """Largest real eigenvalue; equilibrium interpretation only near equilibrium."""
+    return float(np.linalg.eigvals(jacobian(model, b)).real.max())
 
 
 def compare(control: Trajectory, treated: Trajectory, target: int, cfg: dict) -> dict:

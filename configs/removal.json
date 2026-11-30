@@ -1,0 +1,5 @@
+{
+  "extends": "default.json",
+  "replicates": 2,
+  "disturbances": [1.0]
+}

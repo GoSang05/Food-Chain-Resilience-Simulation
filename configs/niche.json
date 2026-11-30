@@ -1,0 +1,6 @@
+{
+  "extends": "default.json",
+  "generator": "niche",
+  "species": 8,
+  "connectance": {"sparse": 0.10, "medium": 0.18, "dense": 0.26}
+}

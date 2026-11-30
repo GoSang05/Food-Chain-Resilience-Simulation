@@ -25,7 +25,10 @@ def preferences(adjacency: Array, mode: str = "balanced") -> Array:
 
 def trophic_levels(adjacency: Array) -> Array:
     """Diet-averaged structural TL; raises for closed consumer-only cycles."""
-    return np.linalg.solve(np.eye(len(adjacency)) - preferences(adjacency), np.ones(len(adjacency)))
+    levels = np.linalg.solve(np.eye(len(adjacency)) - preferences(adjacency), np.ones(len(adjacency)))
+    if not np.isfinite(levels).all() or np.any(levels < 1 - 1e-8):
+        raise np.linalg.LinAlgError("Undefined trophic levels")
+    return levels
 
 
 def niche_web(n: int, connectance: float, rng: np.random.Generator) -> Array:

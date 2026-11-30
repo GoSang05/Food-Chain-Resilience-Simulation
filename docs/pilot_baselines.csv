@@ -1,0 +1,11 @@
+baseline_id,replicate,kind,mode,seed,species,links,connectance,basal_count,top_count,max_trophic_level,weakly_connected,weight_mean,weight_sd,diet_concentration,accepted,coexist,baseline_drift,relative_speed,baseline_regime,reason,local_max_real_eigenvalue
+chain-0-balanced,0,chain,balanced,2826660301,6,5,0.1388888888888889,1,1,6.0,True,1.0,0.0,1.0,False,False,0.7636267619491081,0.0,equilibrium,pre_disturbance_extinction,
+sparse-0-balanced,0,sparse,balanced,3001425731,6,6,0.16666666666666666,1,1,5.5,True,0.8333333333333334,0.23570226039551584,0.9,False,False,0.0,0.0,equilibrium,pre_disturbance_extinction,
+medium-0-balanced,0,medium,balanced,3238713655,6,9,0.25,1,1,3.75,True,0.5555555555555555,0.24845199749997665,0.6666666666666667,False,False,1.9968886221175197,0.13784713952012623,bounded_non_equilibrium,pre_disturbance_extinction,
+medium-0-specialist,0,medium,specialist,3238713655,6,9,0.25,1,1,3.75,True,0.5555555555555556,0.43169204844583137,0.891,False,False,0.6797160730279057,0.13065512427427622,bounded_non_equilibrium,pre_disturbance_extinction,
+dense-0-balanced,0,dense,balanced,1528540548,6,12,0.3333333333333333,1,1,3.583333333333333,True,0.4166666666666667,0.2041241452319315,0.5166666666666667,False,False,1.985065418091968,0.857287858010707,bounded_non_equilibrium,pre_disturbance_extinction,
+chain-1-balanced,1,chain,balanced,3115393143,6,5,0.1388888888888889,1,1,6.0,True,1.0,0.0,1.0,False,False,0.5780439525261363,0.0,equilibrium,pre_disturbance_extinction,
+sparse-1-balanced,1,sparse,balanced,3032896163,6,6,0.16666666666666666,1,1,4.5,True,0.8333333333333334,0.23570226039551584,0.9,False,False,0.0,0.0,equilibrium,pre_disturbance_extinction,
+medium-1-balanced,1,medium,balanced,2100732299,6,9,0.25,1,1,4.083333333333333,True,0.5555555555555556,0.24845199749997665,0.6666666666666667,False,False,0.0,0.0,equilibrium,pre_disturbance_extinction,
+medium-1-specialist,1,medium,specialist,2100732299,6,9,0.25,1,1,4.083333333333333,True,0.5555555555555556,0.43169204844583137,0.891,False,False,0.0,0.0,equilibrium,pre_disturbance_extinction,
+dense-1-balanced,1,dense,balanced,419301441,6,12,0.3333333333333333,1,1,3.7708333333333335,True,0.4166666666666666,0.20412414523193154,0.5166666666666667,False,False,0.0,0.0,equilibrium,pre_disturbance_extinction,

@@ -98,6 +98,19 @@ def make_figures(out: Path, results: pd.DataFrame, baselines: pd.DataFrame) -> N
     ax.set(xlabel="Biomass removal fraction (unitless)", ylabel="Recovery time, recovered trials only (time units)")
     ax.legend()
     save(fig, figures, "07_target_roles")
+    if (out / 'interactions.csv').exists():
+        interactions = pd.read_csv(out / 'interactions.csv')
+        fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+        for kind in ['chain', 'sparse', 'medium', 'dense']:
+            ids = baselines[(baselines.kind == kind) & (baselines['mode'] == 'balanced')].baseline_id
+            frame = interactions[interactions.baseline_id.isin(ids)]
+            off = frame[frame.consumer_or_row != frame.prey_or_column]
+            axes[0].hist(off.jacobian_entry, bins=20, histtype='step', label=kind)
+            axes[1].hist(frame.loc[frame.diet_weight > 0, 'feeding_flux'], bins=15, histtype='step', label=kind)
+        axes[0].set(xlabel='Off-diagonal community Jacobian entry (1/time unit)', ylabel='Matrix entries (count)')
+        axes[1].set(xlabel='Baseline feeding flux Q (biomass/time units)', ylabel='Feeding links (count)')
+        for ax in axes: ax.legend(fontsize=8)
+        save(fig, figures, '08_realized_interactions')
 
 
 def group_plot(ax, frame: pd.DataFrame, x: str, y: str, label: str) -> None:
@@ -107,6 +120,9 @@ def group_plot(ax, frame: pd.DataFrame, x: str, y: str, label: str) -> None:
         xs.append(value)
         means.append(data.mean() if len(data) else np.nan)
         widths.append(student_t.ppf(.975, len(data) - 1) * data.std(ddof=1) / np.sqrt(len(data)) if len(data) > 1 else np.nan)
+    if y == 'recovery_time' and not np.isfinite(means).any() and not getattr(ax, '_no_recovery_label', False):
+        ax.text(.5, .5, 'No recovery observed in these groups', transform=ax.transAxes, ha='center', fontsize=9)
+        ax._no_recovery_label = True
     ax.errorbar(xs, means, yerr=widths, marker="o", capsize=3, label=label)
 
 
@@ -125,7 +141,7 @@ def write_report(out: Path, results: pd.DataFrame, baselines: pd.DataFrame) -> N
                  "서로 다른 교란 강도를 합친 표는 기술 요약이며 유의성 검정이 아니다. 조건별 평균·95% t 구간은 summary.csv에 있다.",
                  "회복시간이 짧으면 이 모델의 유한 교란 후 복귀가 빠르다는 뜻이며 실제 생태계의 보편 법칙을 입증하지 않는다.",
                  "추가 멸종이 0이면 이 조건·관측 기간에서 연쇄 멸종을 관찰하지 못했다는 뜻이다. 구조적 강건성의 증거로 확대할 수 없다.",
-                 "연결 증가 시 먹이 분산뿐 아니라 영양단계와 그로부터 정한 체질량·대사율도 바뀐다. 연결 수의 순수 인과 효과로 해석하지 않는다.",
+                 "동일 반복 번호의 A 조건은 종별 체질량·생리 매개변수를 고정한다. 연결 추가로 영양단계와 먹이 경로가 함께 바뀌므로 구조 효과와 연결 수 효과를 완전히 분리하지는 못한다.",
                  "실험 B는 구조와 생리 매개변수를 고정하지만 선호 가중치 변경 후 기준 상태를 다시 만든다. 서로 다른 기준 상태의 생물량도 결과에 관여한다.",
                  "실험 C는 같은 기준 상태에서 역할별로 비교한다. 가장 낮은 인덱스 또는 중간 영양단계에 가까운 대표 종을 사용한다."]
     else:

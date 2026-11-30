@@ -11,7 +11,7 @@ import pandas as pd
 from scipy.stats import t as student_t
 from .networks import generate, describe, target_species
 from .model import make_model, integrate
-from .metrics import baseline_status, local_eigenvalue, compare
+from .metrics import baseline_status, local_eigenvalue, compare, jacobian
 
 
 def load_config(path: str | Path) -> dict:
@@ -75,10 +75,11 @@ def run(cfg: dict, destination: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
                 "git_dirty": bool(subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True).stdout),
                 "packages": {p: importlib.metadata.version(p) for p in ["numpy", "scipy", "networkx", "matplotlib", "pandas"]}}
     (destination / "metadata.json").write_text(json.dumps(metadata, indent=2))
-    results, baselines, numerical = [], [], []
+    results, baselines, numerical, interactions, species_metrics = [], [], [], [], []
     master = np.random.SeedSequence(cfg["seed"])
     seeds = iter(master.generate_state(cfg["replicates"] * 4, dtype=np.uint32))
     for rep in range(cfg["replicates"]):
+        parameter_seed = int(np.random.SeedSequence([cfg["seed"], rep, 999]).generate_state(1)[0])
         for kind in ["chain", "sparse", "medium", "dense"]:
             seed = int(next(seeds))
             a = generate(cfg["species"], kind, cfg["connectance"].get(kind, 0), np.random.default_rng(seed), cfg["generator"])
@@ -90,9 +91,9 @@ def run(cfg: dict, destination: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
                 continue
             for mode in (["balanced", "specialist"] if kind == "medium" else ["balanced"]):
                 ident = f"{kind}-{rep}-{mode}"
-                model = make_model(a, cfg["model"], np.random.default_rng(seed + 1), mode, cfg["parameter_jitter"])
+                model = make_model(a, cfg["model"], np.random.default_rng(parameter_seed), mode, cfg["parameter_jitter"])
                 w = model.weights[model.weights > 0]
-                base_record = {"baseline_id": ident, "replicate": rep, "kind": kind, "mode": mode, "seed": seed,
+                base_record = {"baseline_id": ident, "replicate": rep, "kind": kind, "mode": mode, "seed": seed, "parameter_seed": parameter_seed,
                                **description, "weight_mean": float(w.mean()) if len(w) else 0,
                                "weight_sd": float(w.std()) if len(w) else 0,
                                "diet_concentration": float(np.mean(np.sum(model.weights[~model.basal]**2, axis=1))) if (~model.basal).any() else 0}
@@ -108,6 +109,13 @@ def run(cfg: dict, destination: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
                         print(ident, status["reason"], flush=True)
                         continue
                     control = integrate(model, burn.biomass[-1], cfg["horizon"], cfg)
+                    flux = model.flux(burn.biomass[-1])
+                    community = jacobian(model, burn.biomass[-1])
+                    for i in range(len(a)):
+                        for j in range(len(a)):
+                            interactions.append({"baseline_id": ident, "consumer_or_row": i, "prey_or_column": j,
+                                                 "diet_weight": model.weights[i, j], "feeding_flux": flux[i, j],
+                                                 "jacobian_entry": community[i, j]})
                     np.savez_compressed(destination / "trajectories" / f"{ident}-control.npz", time=control.time, biomass=control.biomass)
                     baselines.append(base_record)
                     tasks = []
@@ -130,6 +138,12 @@ def run(cfg: dict, destination: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
                                 initial[target] *= 1 - strength
                                 tr = integrate(model, initial, cfg["horizon"], cfg)
                                 cache[key] = compare(control, tr, target, cfg)
+                                for s in range(len(a)):
+                                    species_metrics.append({"trial_id": trial_id, "species": s,
+                                        "before": float(control.biomass[0, s]), "after": float(tr.biomass[-1, s]),
+                                        "control_final": float(control.biomass[-1, s]),
+                                        "max_control_relative_decline": float(np.maximum(0, (control.biomass[:, s] - tr.biomass[:, s]) / np.maximum(control.biomass[:, s], cfg["extinction_threshold"])).max()),
+                                        "extinction_time": tr.extinctions.get(s, np.nan)})
                                 np.savez_compressed(destination / "trajectories" / f"{trial_id}.npz", time=tr.time, biomass=tr.biomass, control=control.biomass)
                                 if strength == max(cfg["disturbances"]) and role == "intermediate" and rep == 0:
                                     tight = copy.deepcopy(cfg)
@@ -144,13 +158,40 @@ def run(cfg: dict, destination: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
                     baselines[-1].update({f"target_{role}": target_species(a, role) for role in ["producer", "intermediate", "top"]})
                     print(ident, "accepted", flush=True)
                 except (RuntimeError, ValueError, FloatingPointError) as exc:
+                    # A partially completed candidate must not contaminate summaries.
+                    results[:] = [r for r in results if r['baseline_id'] != ident]
+                    baselines[:] = [r for r in baselines if r['baseline_id'] != ident]
+                    interactions[:] = [r for r in interactions if r['baseline_id'] != ident]
+                    species_metrics[:] = [r for r in species_metrics if not r['trial_id'].startswith(ident + '-')]
+                    numerical[:] = [r for r in numerical if not r['trial_id'].startswith(ident + '-')]
                     failure = base_record | {"accepted": False, "reason": "numerical_or_model_failure", "error": str(exc)}
                     baselines.append(failure)
                     print(ident, str(exc), flush=True)
     frames = pd.DataFrame(results), pd.DataFrame(baselines)
     frames[0].to_csv(destination / "results.csv", index=False)
     frames[1].to_csv(destination / "baselines.csv", index=False)
-    pd.DataFrame(numerical).to_csv(destination / "numerical_checks.csv", index=False)
+    pd.DataFrame(numerical, columns=["trial_id", "max_absolute_biomass_error", "same_extinct_species", "passed"]).to_csv(destination / "numerical_checks.csv", index=False)
+    pd.DataFrame(interactions).to_csv(destination / "interactions.csv", index=False)
+    pd.DataFrame(species_metrics).to_csv(destination / "species_metrics.csv", index=False)
     if len(frames[0]):
         summarize(frames[0]).to_csv(destination / "summary.csv", index=False)
+        paired_differences(frames[0]).to_csv(destination / "paired_B.csv", index=False)
     return frames
+
+
+def paired_differences(results: pd.DataFrame) -> pd.DataFrame:
+    """B: specialist minus balanced, matched by replicate and pulse strength."""
+    b = results[results.experiment == 'B']
+    rows = []
+    for strength, frame in b.groupby('disturbance'):
+        for metric in ['recovery_time', 'resistance', 'secondary_extinction_fraction']:
+            pivot = frame.pivot(index='replicate', columns='mode', values=metric)
+            if not {'specialist', 'balanced'} <= set(pivot.columns):
+                continue
+            delta = (pivot.specialist - pivot.balanced).dropna()
+            n = len(delta)
+            mean = delta.mean() if n else np.nan
+            width = student_t.ppf(.975, n-1) * delta.std(ddof=1) / np.sqrt(n) if n > 1 else np.nan
+            rows.append({'disturbance': strength, 'metric': metric, 'paired_n': n,
+                         'specialist_minus_balanced': mean, 'ci_lower': mean-width, 'ci_upper': mean+width})
+    return pd.DataFrame(rows)

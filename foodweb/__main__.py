@@ -20,6 +20,8 @@ def main() -> None:
     print(f"Saved {len(results)} analysis rows to {out}")
     if results.empty:
         raise SystemExit("No accepted baseline: inspect baselines.csv; no resilience inference possible")
+    if (baselines.reason == 'numerical_or_model_failure').any():
+        raise SystemExit("Some candidates failed integration: inspect baselines.csv before interpreting results")
     import pandas as pd
     checks = pd.read_csv(out / "numerical_checks.csv")
     if not checks.empty and not checks.passed.all():

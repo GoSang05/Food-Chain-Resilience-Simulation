@@ -4,7 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 import numpy as np
 from scipy.integrate import solve_ivp
-from .networks import Array, preferences, trophic_levels
+from .networks import Array, preferences
 
 
 @dataclass
@@ -39,7 +39,9 @@ def make_model(a: Array, settings: dict, rng: np.random.Generator,
     """All numerical defaults are illustrative assumptions, not fitted paper values."""
     n = len(a)
     basal = a.sum(axis=1) == 0
-    mass = settings["mass_ratio"] ** (trophic_levels(a) - 1)
+    # Fixed species identities across networks: adding links must not alter q_i.
+    # Rank increases with size; realized trophic level is measured separately.
+    mass = settings["mass_ratio"] ** np.arange(n, dtype=float)
     scale = mass ** settings["allometric_exponent"]
     noise = rng.lognormal(0, jitter, (4, n))
     return Model(preferences(a, mode), basal,
@@ -69,6 +71,8 @@ def integrate(model: Model, initial: Array, duration: float, cfg: dict) -> Traje
         raise ValueError("Invalid initial biomass")
     if duration <= 0 or cfg["sample_step"] <= 0:
         raise ValueError("Duration and sample step must be positive")
+    if np.max(initial) >= cfg["biomass_ceiling"]:
+        raise RuntimeError("Initial biomass reaches biomass ceiling")
     times = np.linspace(0, duration, int(np.ceil(duration / cfg["sample_step"])) + 1)
     out = np.full((len(times), len(initial)), np.nan)
     b = initial.copy()
@@ -100,7 +104,7 @@ def integrate(model: Model, initial: Array, duration: float, cfg: dict) -> Traje
             raise RuntimeError(sol.message)
         end = sol.t[-1]
         mask = (times > start) & (times <= end)
-        values = sol.sol(times[mask]).T
+        values = sol.sol(times[mask]).T if mask.any() else np.empty((0, len(b)))
         if values.size and (not np.isfinite(values).all() or values.min() < -10 * cfg["atol"]):
             raise RuntimeError("Nonfinite or materially negative integration result")
         out[mask] = np.maximum(values, 0)
