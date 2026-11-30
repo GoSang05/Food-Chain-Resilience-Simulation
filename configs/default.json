@@ -1,0 +1,23 @@
+{
+  "seed": 20261130,
+  "species": 4,
+  "replicates": 8,
+  "generator": "cascade",
+  "connectance": {"sparse": 0.25, "medium": 0.3125, "dense": 0.375},
+  "disturbances": [0.2, 0.5, 0.8],
+  "burn_in": 2500.0,
+  "horizon": 1000.0,
+  "sample_step": 2.0,
+  "extinction_threshold": 1e-7,
+  "recovery_tolerance": 0.1,
+  "recovery_dwell": 100.0,
+  "baseline_window": 400.0,
+  "equilibrium_tolerance": 0.001,
+  "baseline_drift_tolerance": 0.15,
+  "rtol": 1e-7,
+  "atol": 1e-10,
+  "max_step": 2.0,
+  "biomass_ceiling": 100.0,
+  "parameter_jitter": 0.05,
+  "model": {"growth": 1.0, "capacity": 1.0, "metabolism": 0.12, "ingestion": 0.9, "efficiency": 0.65, "half_saturation": 0.15, "consumer_self_limitation": 1.0, "mass_ratio": 10.0, "allometric_exponent": -0.25}
+}
