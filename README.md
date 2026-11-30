@@ -5,6 +5,8 @@
 
 ## 바로 사용할 발표 자료
 
+코드·알고리즘·선행연구·결과·원인을 자세히 이해하려면 [학습용 상세 PPT](presentation/study/상세설명.pptx) 또는 [PDF](presentation/study/상세설명.pdf)를 본다. 흰 배경 41장으로 구성했고, 기존 60개 주 교란 궤도에서 새로 계산한 먹이 공급·병목·감쇠 진단을 포함한다.
+
 **연결 수와 관계의 세기를 구분하는 새 실험:** [세 모형 결과](examples/three-webs/report.md) · [관련 선행연구와 재현 범위](docs/interaction_studies.md) · [비교 PPT](presentation/세모형비교.pptx) · [PDF](presentation/세모형비교.pdf).
 
 먹이사슬(3링크), 균등한 먹이그물1(6링크), 기존 먹이에 집중한 먹이그물2(같은6링크)를 같은 생리율·교란 조건에서 비교한다.

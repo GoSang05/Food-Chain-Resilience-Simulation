@@ -1,0 +1,13 @@
+{
+  "slides": 41,
+  "populated_notes": 41,
+  "pdf_pages": 41,
+  "rendered_and_inspected": "41 pages; final formula and caption corrections checked",
+  "all_shapes_inside_slide": true,
+  "diagnostic_runs": 60,
+  "species_diagnostics": 240,
+  "all_primary_recovery_times_match": true,
+  "weighted_food_loss_identity_verified": true,
+  "original_simulation_parameters_changed": false,
+  "literature_status": "qualitative explanation and comparison; exact primary-paper reproduction remains unverified"
+}

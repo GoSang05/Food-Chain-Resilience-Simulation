@@ -1,0 +1,20 @@
+{
+  "purpose": "post-hoc mechanism diagnostics; original experiment unchanged",
+  "replicates_per_case": 20,
+  "all_60_primary_recovery_times_match_archive": true,
+  "new_pulse_runs_needed": 0,
+  "common_state": [
+    0.2,
+    0.2,
+    0.2,
+    0.2
+  ],
+  "common_state_is_equilibrium": false,
+  "interpretation": "instantaneous feeding calculation supports a direct allocation effect; not a complete causal decomposition",
+  "sha256": {
+    "examples/three-webs/results.csv": "b534ba8c3adb1a26b7c7c81310da3c2dc4d31993d2f0c0db7fd9d4b6caec2be8",
+    "examples/three-webs/config.json": "b4f9d8155199cf597a1ece7bfd2b7cc77fb49a5c496137dd9abb9087ce2a557d",
+    "foodweb/model.py": "7f49be38da84da40764ce3499bb809ccfbddf4205591fa9db06f8d328f10be80",
+    "foodweb/three_webs.py": "d0c126e926bf7ea65855a8a2e3649c01f04744cf68b4b39c12e08e02212f4276"
+  }
+}
