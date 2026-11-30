@@ -1,0 +1,20 @@
+{
+  "tests": "30 passed",
+  "main_replicates": 20,
+  "cases": 3,
+  "main_pulse_runs": 180,
+  "sweep_runs": 50,
+  "baseline_conditions": 110,
+  "all_baselines_accepted": true,
+  "numeric_checks_passed": 3,
+  "all_trajectories_finite_nonnegative": true,
+  "paper_replication_status": "not exact; primary full text blocked; see docs/interaction_studies.md",
+  "source_sha256": {
+    "foodweb/model.py": "7f49be38da84da40764ce3499bb809ccfbddf4205591fa9db06f8d328f10be80",
+    "foodweb/metrics.py": "f78d215ae9678421376d99348c6be3a50fba6f7c8de5f5fd43c14562f179a180",
+    "foodweb/three_webs.py": "d0c126e926bf7ea65855a8a2e3649c01f04744cf68b4b39c12e08e02212f4276",
+    "foodweb/networks.py": "77d0bfd9b20939f53b01b9a749345443a8cd938950a5612bd2b9856c61af3330",
+    "configs/three_webs.json": "4636786a10a8532fad4130ff4d8c16188af4072773f4ce0e0ab263d7a39803de"
+  },
+  "presentation": "5 slides rendered and visually inspected; no exact original-paper replication claim"
+}

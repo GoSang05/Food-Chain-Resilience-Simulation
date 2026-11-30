@@ -5,6 +5,12 @@
 
 ## 바로 사용할 발표 자료
 
+**연결 수와 관계의 세기를 구분하는 새 실험:** [세 모형 결과](examples/three-webs/report.md) · [관련 선행연구와 재현 범위](docs/interaction_studies.md) · [비교 PPT](presentation/세모형비교.pptx) · [PDF](presentation/세모형비교.pdf).
+
+먹이사슬(3링크), 균등한 먹이그물1(6링크), 기존 먹이에 집중한 먹이그물2(같은6링크)를 같은 생리율·교란 조건에서 비교한다.
+`python -m foodweb.three_webs --config configs/three_webs.json --output results/new-three-webs`로 주 비교20회와 집중도 탐색을 모두 실행한다.
+이 실험은 문헌 아이디어의 설명용 확장이며 원논문 특정 사례의 정확한 재현은 아니다. 별도 3종 잡식 모듈은 `python -m foodweb.omnivory_motif --output results/new-motif`로 실행한다.
+
 간단한 그림 위주로 이해하려면 [이해용 PPT 6장](presentation/이해용.pptx) 또는 [PDF](presentation/이해용.pdf)를 먼저 본다.
 
 [발표 PPT](presentation/발표자료.pptx) · [발표 PDF](presentation/발표자료.pdf) · [대본·예상 질문 PDF](presentation/발표대본.pdf) · [편집용 대본](presentation/발표대본.docx)

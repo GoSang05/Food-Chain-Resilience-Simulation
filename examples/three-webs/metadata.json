@@ -1,0 +1,6 @@
+{
+  "git_commit": "5b46496567d6a3802cccdaae4eac266d526efa06",
+  "git_dirty": true,
+  "model": "existing Holling-II biomass model; allometry and self-limitation unchanged",
+  "purpose": "illustrative mechanism experiment; not exact paper replication"
+}
