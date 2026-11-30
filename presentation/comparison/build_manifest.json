@@ -1,0 +1,76 @@
+{
+  "input_directory": "results/ppt-reference-fit",
+  "slide_count": 36,
+  "fit_code_sha256": "eb595a66154c49994b2272d782b632a45acfb48f336f6ba8b6fa6aaf59d311c4",
+  "validation_metrics": [
+    {
+      "model": "logistic",
+      "phase": "validation",
+      "n": 4,
+      "rmse_counts": 950.5064110778002,
+      "mae_counts": 927.5000000000002,
+      "rmsle": 1.4646320649772107
+    },
+    {
+      "model": "heatwave",
+      "phase": "validation",
+      "n": 4,
+      "rmse_counts": 749.3458347127406,
+      "mae_counts": 667.8813496274915,
+      "rmsle": 1.313742215386468
+    },
+    {
+      "model": "heatwave_competition",
+      "phase": "validation",
+      "n": 4,
+      "rmse_counts": 204.74349751539185,
+      "mae_counts": 198.15216388505297,
+      "rmsle": 0.5769249120465596
+    },
+    {
+      "model": "last_observation_benchmark",
+      "phase": "validation",
+      "n": 4,
+      "rmse_counts": 214.6980437731094,
+      "mae_counts": 200.75,
+      "rmsle": 0.5742184249492052
+    }
+  ],
+  "recovery_indices": [
+    {
+      "model": "logistic",
+      "reference": 1330.25,
+      "initial_2016": 1330.250002918,
+      "endpoint_2021": 1330.25,
+      "R_2016_to_2021": null,
+      "status": "no_disturbance_term; not a recovery test"
+    },
+    {
+      "model": "heatwave",
+      "reference": 1330.25,
+      "initial_2016": 127.426051643,
+      "endpoint_2021": 819.5644357364,
+      "R_2016_to_2021": 0.403930284,
+      "status": "defined"
+    },
+    {
+      "model": "heatwave_competition",
+      "reference": 1330.25,
+      "initial_2016": 90.9516120665,
+      "endpoint_2021": 396.2662537016,
+      "R_2016_to_2021": 0.1404855066,
+      "status": "defined"
+    },
+    {
+      "model": "observed",
+      "reference": 1330.25,
+      "initial_2016": 96.0,
+      "endpoint_2021": 669.0,
+      "R_2016_to_2021": 0.302294909,
+      "status": "defined"
+    }
+  ],
+  "reference_pdf": "user-supplied 생실수정.pdf; composition reference only",
+  "field_units": "expected individuals in38m2; years",
+  "empirical_counts_unchanged": true
+}

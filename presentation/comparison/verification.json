@@ -1,0 +1,16 @@
+{
+  "pptx_slides": 36,
+  "pdf_pages": 36,
+  "explanatory_notes_all_slides": true,
+  "shapes_inside_slides": true,
+  "rendered_words_inside_pages": true,
+  "all36pages_visually_reviewed": true,
+  "model_reexecuted": true,
+  "predictions_identical_to_archived_run": true,
+  "validation_rmse_independently_recomputed": true,
+  "unit_tests": "41 passed in1.24s",
+  "files_sha256": {
+    "생태계회복_연구와시뮬레이션.pptx": "21c31ab906d4e827152277132e0f07eec89c00044d1746e808f1a5d1b41d4417",
+    "생태계회복_연구와시뮬레이션.pdf": "1b6c7ea2788df358ecb2658e3ccf71de9f4260f716f2d789ae06a83136764a97"
+  }
+}

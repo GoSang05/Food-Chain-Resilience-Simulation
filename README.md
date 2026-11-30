@@ -5,6 +5,8 @@
 
 ## 바로 사용할 발표 자료
 
+**첨부 PDF 구성을 참고해 보강한 36장 자료:** [PPTX](presentation/comparison/생태계회복_연구와시뮬레이션.pptx) · [PDF](presentation/comparison/생태계회복_연구와시뮬레이션.pdf) · [슬라이드별 자세한 설명](presentation/comparison/슬라이드설명.md). 기본 개념 → 실제 현장 연구 → 알고리즘·코드 구조 → 관측과 예측의 직접 비교 → 차이의 원인 순서다. 본문은 짧게 쓰고 근거와 계산 설명은 노트에 담았다.
+
 **실제 개체 수와 알고리즘 시뮬레이션의 직접 비교:** [겹쳐 그린 그래프](examples/field-population-fit/figures/01_observed_vs_simulated.png) · [알고리즘과 검증 결과](docs/field_simulation_comparison.md) · [관측/예측 CSV](examples/field-population-fit/observed_vs_simulated.csv). 로지스틱·폭염·관측 홍합 경쟁을 포함한 후보 모형을2010~2020년 자료로 보정하고2021~2024년 개체 수와 비교했다. `python -m foodweb.field_population --output results/new-fit`로 재현한다. 경쟁 모형은 큰 감소·제한된 회복을 나타냈지만 연간 변동과 재감소를 재현하지 못했고, 단순 기준 대비 예측 우월성도 제한적이다.
 
 실제 생태계의 사건 후 회복을 다룬 자료는 [현장 연구와 회복 지수](docs/empirical_recovery.md), [PPT](presentation/field-recovery/현장연구와회복지수.pptx), [PDF](presentation/field-recovery/현장연구와회복지수.pdf)에 있다. MARINe의 실제 해조류 개체 수·조사 면적 원자료를 포함하고, Orwin–Wardle형 지수의 현장 기준선 및 다종 거리 확장을 구분했다. 원자료 재분석은 `python scripts/analyze_field_recovery.py`로 실행한다.
