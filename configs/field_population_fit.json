@@ -1,0 +1,18 @@
+{
+  "site_id": 12,
+  "season": "Summer",
+  "first_year": 2010,
+  "last_year": 2024,
+  "train_last_year": 2020,
+  "reference_years": [2010, 2011, 2012, 2013],
+  "heatwave_start": 2014.0,
+  "heatwave_end": 2017.0,
+  "seed": 20261130,
+  "optimizer_starts": 20,
+  "r_bounds": [0.001, 3.0],
+  "heat_mortality_bounds": [0.0, 10.0],
+  "competition_bounds": [0.0, 20.0],
+  "forcing_time_assumption": "mussel survey years represented by year+0.5; zero-order hold thereafter",
+  "forecast_forcing": "no new heatwave; mussel observations after2020 excluded and last available cover held fixed",
+  "loss": "sum of squared log1p population residuals; initial condition excluded"
+}
