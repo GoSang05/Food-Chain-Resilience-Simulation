@@ -77,6 +77,11 @@ Butts(2026 공개 코드)의 **Food web complexity alters phytoplankton persiste
 
 밀도 단위는 개체/㎡다. 현장5는 기준을 초과해 증가했으나 지수는 “기준과의 거리”를 평가하므로1미만이다. 현장1·3의 음수는2016년보다2021년에 기준 밀도와의 차이가 커졌다는 뜻이다. 원인별 효과를 이 표만으로 분리할 수 없다. 기준 기간·연간 변동·반복 교란의 영향이 남아 있다.
 
+### 실제 개체 수 그래프
+
+[현장12의 관측 개체 수 그래프](../examples/field-recovery/observed_population_counts.png)는 매년 여름 총38㎡에서 센 개체 수를 그대로 표시한다. 2013년2008개체,2015년52개체,2021년669개체,2024년163개체가 관측됐다. 이 조사 면적은 표시한 모든 연도에 같다. 지역 전체의 개체 수 추정값으로 확대하지 않는다.
+같은 자료의 [개체 밀도 그래프](../examples/field-recovery/site12_observed_density.png)와 [관측값 CSV](../examples/field-recovery/site12_observed_counts.csv)도 저장했다. 재생성 명령은 `python scripts/plot_observed_counts.py`다.
+
 ## 4. 우리 시뮬레이션에 적용
 
 기준은 기존 무교란 대조군 C_i(t), 교란군은 B_i(t)다. 다종 공동체 거리로 기존 회복 판정에서 사용한 `D(t)=max_i |B_i(t)−C_i(t)|/max(C_i(t),10⁻⁷)`를 사용한다. 이것은 원논문 단일 변수 차이의 **프로젝트용 공동체 확장**이다.
