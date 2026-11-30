@@ -5,6 +5,8 @@
 
 ## 바로 사용할 발표 자료
 
+실제 생태계의 사건 후 회복을 다룬 자료는 [현장 연구와 회복 지수](docs/empirical_recovery.md), [PPT](presentation/field-recovery/현장연구와회복지수.pptx), [PDF](presentation/field-recovery/현장연구와회복지수.pdf)에 있다. MARINe의 실제 해조류 개체 수·조사 면적 원자료를 포함하고, Orwin–Wardle형 지수의 현장 기준선 및 다종 거리 확장을 구분했다. 원자료 재분석은 `python scripts/analyze_field_recovery.py`로 실행한다.
+
 코드·알고리즘·선행연구·결과·원인을 자세히 이해하려면 [학습용 상세 PPT](presentation/study/상세설명.pptx) 또는 [PDF](presentation/study/상세설명.pdf)를 본다. 흰 배경 41장으로 구성했고, 기존 60개 주 교란 궤도에서 새로 계산한 먹이 공급·병목·감쇠 진단을 포함한다.
 
 **연결 수와 관계의 세기를 구분하는 새 실험:** [세 모형 결과](examples/three-webs/report.md) · [관련 선행연구와 재현 범위](docs/interaction_studies.md) · [비교 PPT](presentation/세모형비교.pptx) · [PDF](presentation/세모형비교.pdf).

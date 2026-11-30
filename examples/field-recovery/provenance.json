@@ -1,0 +1,17 @@
+{
+  "field_source": "https://github.com/fgerraty/Postelsia_Collapse",
+  "field_commit": "cfada318dc35fb5996a5301265b432d169b50e3b",
+  "dataset_doi": "10.5281/zenodo.18274746",
+  "input_sha256": "2fdfc0577628680802431ae3922ebe1657cd8c5cf773ea10955f50d31e3e47c9",
+  "measurement": "Postelsia individuals per square metre; original plot counts and areas supplied",
+  "author_aggregation_reused": "sum counts / sum areas within site/year/season; Summer at sites1-12, Spring at13-17",
+  "our_added_analysis": "2010-2013 reference mean, 2016 endpoint of heatwave period, 2021 five-year follow-up; at least2 reference observations",
+  "field_index_is_authors_published_index": false,
+  "all_sites": 17,
+  "included_sites": 7,
+  "exclusions_saved": true,
+  "missing_endpoints_imputed": false,
+  "simulation_recomputed_runs": 0,
+  "index": "Orwin-Wardle endpoint formula; scalar-abundance reference substituted by pre-event mean for field data; max relative species deviation for simulation",
+  "limits": "Endpoint state recovery, not recovery speed. Field multi-stressor event has no unperturbed counterfactual; do not numerically rank field five years against simulation100T."
+}

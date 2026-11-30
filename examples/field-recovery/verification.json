@@ -1,0 +1,12 @@
+{
+  "field_raw_plot_records": 506,
+  "field_sites": 17,
+  "eligible_index_sites": 7,
+  "missing_values_imputed": false,
+  "method_tests": "36 passed (entire project suite)",
+  "slides": 9,
+  "pdf_pages": 9,
+  "data_vs_simulation_time_units_compared_directly": false,
+  "field_scores_are_our_reanalysis": true,
+  "simulation_distance_is_explicit_extension": true
+}
