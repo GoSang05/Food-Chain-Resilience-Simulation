@@ -1,0 +1,4 @@
+disturbance,metric,paired_n,specialist_minus_balanced,ci_lower,ci_upper
+1.0,recovery_time,0,,,
+1.0,resistance,2,-0.010078523233501724,-0.020901295169387258,0.0007442487023838103
+1.0,secondary_extinction_fraction,2,0.0,0.0,0.0

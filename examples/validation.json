@@ -1,0 +1,22 @@
+{
+  "examples/default": {
+    "baseline_conditions": 40,
+    "unique_pulses": 168,
+    "analysis_rows": 216,
+    "png_figures": 8,
+    "svg_figures": 8,
+    "numerical_checks_passed": 5,
+    "max_tolerance_comparison_error": 2.085854188260683e-07
+  },
+  "examples/removal": {
+    "baseline_conditions": 10,
+    "unique_pulses": 14,
+    "analysis_rows": 18,
+    "png_figures": 8,
+    "svg_figures": 8,
+    "numerical_checks_passed": 5,
+    "max_tolerance_comparison_error": 1.7063528146010754e-08
+  },
+  "repeatability": "Two full default runs have identical results.csv values",
+  "unit_tests": "23 passed"
+}

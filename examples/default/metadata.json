@@ -1,0 +1,12 @@
+{
+  "python": "3.12.14",
+  "git_commit": "828128d21acbf42d90619850bd5c2bef8f55fd69",
+  "git_dirty": false,
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "networkx": "3.7",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.1"
+  }
+}

@@ -1,0 +1,6 @@
+trial_id,max_absolute_biomass_error,same_extinct_species,passed
+chain-0-balanced-s1-d0.8,1.524414480202907e-07,True,True
+sparse-0-balanced-s1-d0.8,2.085854188260683e-07,True,True
+medium-0-balanced-s1-d0.8,5.7181690937824214e-08,True,True
+medium-0-specialist-s1-d0.8,9.619327334675631e-09,True,True
+dense-0-balanced-s1-d0.8,5.941773795203886e-08,True,True
