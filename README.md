@@ -5,6 +5,8 @@
 
 ## 바로 사용할 발표 자료
 
+간단한 그림 위주로 이해하려면 [이해용 PPT 6장](presentation/이해용.pptx) 또는 [PDF](presentation/이해용.pdf)를 먼저 본다.
+
 [발표 PPT](presentation/발표자료.pptx) · [발표 PDF](presentation/발표자료.pdf) · [대본·예상 질문 PDF](presentation/발표대본.pdf) · [편집용 대본](presentation/발표대본.docx)
 
 본문 14장과 참고문헌·부록 3장으로 약 9~10분 발표를 구성했다. PPT 발표자 노트에도 대본을 넣었다.
