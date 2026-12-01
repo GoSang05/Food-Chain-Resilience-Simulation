@@ -1,0 +1,386 @@
+[
+  {
+    "herb_gain": 4,
+    "capture": 0.05,
+    "web": false,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      45,
+      101,
+      50,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 4,
+    "capture": 0.05,
+    "web": false,
+    "seed": 602,
+    "coexist": false,
+    "end": [
+      30,
+      0,
+      67,
+      109,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "herb_gain": 4,
+    "capture": 0.05,
+    "web": true,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      11,
+      0,
+      57,
+      118,
+      5,
+      7,
+      19
+    ]
+  },
+  {
+    "herb_gain": 4,
+    "capture": 0.05,
+    "web": true,
+    "seed": 602,
+    "coexist": false,
+    "end": [
+      22,
+      93,
+      59,
+      38,
+      5,
+      0,
+      19
+    ]
+  },
+  {
+    "herb_gain": 4,
+    "capture": 0.1,
+    "web": false,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 4,
+    "capture": 0.1,
+    "web": false,
+    "seed": 602,
+    "coexist": false,
+    "end": [
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 4,
+    "capture": 0.1,
+    "web": true,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 4,
+    "capture": 0.1,
+    "web": true,
+    "seed": 602,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 8,
+    "capture": 0.05,
+    "web": false,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      91,
+      101,
+      110,
+      104,
+      0,
+      16,
+      5
+    ]
+  },
+  {
+    "herb_gain": 8,
+    "capture": 0.05,
+    "web": false,
+    "seed": 602,
+    "coexist": true,
+    "end": [
+      82,
+      110,
+      113,
+      82,
+      10,
+      11,
+      9
+    ]
+  },
+  {
+    "herb_gain": 8,
+    "capture": 0.05,
+    "web": true,
+    "seed": 301,
+    "coexist": true,
+    "end": [
+      53,
+      91,
+      101,
+      114,
+      27,
+      16,
+      25
+    ]
+  },
+  {
+    "herb_gain": 8,
+    "capture": 0.05,
+    "web": true,
+    "seed": 602,
+    "coexist": true,
+    "end": [
+      60,
+      102,
+      97,
+      130,
+      21,
+      15,
+      17
+    ]
+  },
+  {
+    "herb_gain": 8,
+    "capture": 0.1,
+    "web": false,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      85,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 8,
+    "capture": 0.1,
+    "web": false,
+    "seed": 602,
+    "coexist": false,
+    "end": [
+      69,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 8,
+    "capture": 0.1,
+    "web": true,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 8,
+    "capture": 0.1,
+    "web": true,
+    "seed": 602,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 12,
+    "capture": 0.05,
+    "web": false,
+    "seed": 301,
+    "coexist": true,
+    "end": [
+      117,
+      131,
+      128,
+      157,
+      18,
+      22,
+      24
+    ]
+  },
+  {
+    "herb_gain": 12,
+    "capture": 0.05,
+    "web": false,
+    "seed": 602,
+    "coexist": true,
+    "end": [
+      127,
+      138,
+      136,
+      135,
+      15,
+      13,
+      23
+    ]
+  },
+  {
+    "herb_gain": 12,
+    "capture": 0.05,
+    "web": true,
+    "seed": 301,
+    "coexist": true,
+    "end": [
+      74,
+      122,
+      95,
+      181,
+      29,
+      16,
+      22
+    ]
+  },
+  {
+    "herb_gain": 12,
+    "capture": 0.05,
+    "web": true,
+    "seed": 602,
+    "coexist": true,
+    "end": [
+      73,
+      127,
+      117,
+      162,
+      30,
+      13,
+      29
+    ]
+  },
+  {
+    "herb_gain": 12,
+    "capture": 0.1,
+    "web": false,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      122,
+      0,
+      0,
+      0,
+      0,
+      0,
+      53
+    ]
+  },
+  {
+    "herb_gain": 12,
+    "capture": 0.1,
+    "web": false,
+    "seed": 602,
+    "coexist": false,
+    "end": [
+      122,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 12,
+    "capture": 0.1,
+    "web": true,
+    "seed": 301,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0,
+      39,
+      0,
+      0
+    ]
+  },
+  {
+    "herb_gain": 12,
+    "capture": 0.1,
+    "web": true,
+    "seed": 602,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0,
+      33,
+      0,
+      0
+    ]
+  }
+]

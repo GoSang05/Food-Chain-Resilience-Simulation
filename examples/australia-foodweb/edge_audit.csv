@@ -1,0 +1,15 @@
+prey,consumer,prey_ko,consumer_ko,retained,full_weight,reduced_weight
+eucalyptus,koala,유칼립투스,코알라,True,1.0,1.0
+understory,wallaby,하층식생,왈라비,False,0.2,0.0
+ground,wallaby,지표식생,왈라비,True,0.8,1.0
+eucalyptus,possum,유칼립투스,주머니쥐,False,0.2,0.0
+understory,possum,하층식생,주머니쥐,True,0.8,1.0
+understory,insect,하층식생,초식성 곤충,False,0.2,0.0
+ground,insect,지표식생,초식성 곤충,True,0.8,1.0
+koala,dingo,코알라,딩고,False,0.16666666666666666,0.0
+wallaby,dingo,왈라비,딩고,True,0.6666666666666666,1.0
+possum,dingo,주머니쥐,딩고,False,0.16666666666666666,0.0
+possum,fox,주머니쥐,붉은여우,True,0.8,1.0
+insect,fox,초식성 곤충,붉은여우,False,0.2,0.0
+possum,kookaburra,주머니쥐,쿠카부라,False,0.2,0.0
+insect,kookaburra,초식성 곤충,쿠카부라,True,0.8,1.0

@@ -5,6 +5,8 @@
 
 ## 바로 사용할 발표 자료
 
+**호주 원본 먹이그물로 비교한 최신 자료:** [26장 PPT](presentation/australia-foodweb/호주먹이그물_연결축소비교.pptx) · [PDF](presentation/australia-foodweb/호주먹이그물_연결축소비교.pdf) · [알고리즘·출처·실행](fire_abm/README_australia.md). 사용자 PDF의10분류군·14연결을 그대로 전사하고, 같은 분류군의7연결 부분망과 총80개 궤도를 비교했다. 새20회에서 원본은동물7분류군 생존20/20, 축소는19/20이며 엄격한 회복판정은양쪽미충족이다. 생리매개변수는합성모형가정으로실측치와구분한다.
+
 **산불 전멸 문제를 수정한 v2:** [수정 결과 PPT](presentation/fire-revision-v2/산불_전멸수정_v2.pptx) · [PDF](presentation/fire-revision-v2/산불_전멸수정_v2.pdf) · [규칙·무산불 점검·새20회 검증](fire_abm/README_v2.md). 양쪽 모두 대조군 공존과 산불 후 동물4종 생존20/20을 확인했다. 기존 엄격한 회복 기준은 양쪽 모두 미충족이며, 먹이그물의 회복 우월성을 결론내리지 않았다.
 
 **기존 산불 PDF를 바탕으로 새로 구현한 실험:** [수정 PPT](presentation/fire-revision/산불_먹이망비교_수정본.pptx) · [PDF](presentation/fire-revision/산불_먹이망비교_수정본.pdf) · [알고리즘·실행 설명](fire_abm/README.md). 같은 종 수와 규칙으로 80개 궤도를 실제 계산했다. 이번 설정은 대조군 공존에 실패하고 두 산불군 모두 동물이 소실되어, 회복성의 우열을 판정하지 않았다. 원본의 기대 결론에 맞추어 결과를 선택하지 않았다.

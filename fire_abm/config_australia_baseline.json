@@ -1,0 +1,52 @@
+{
+  "seed": 20261205,
+  "replicates": 3,
+  "size": 51,
+  "ticks": 3000,
+  "ignite_tick": 1500,
+  "grass_fraction": 0.8,
+  "initial_counts": [
+    38,
+    30,
+    30,
+    50,
+    15,
+    15,
+    15
+  ],
+  "food_gain": [
+    4,
+    4,
+    4,
+    4,
+    30,
+    30,
+    30
+  ],
+  "birth_prob": [
+    0.015,
+    0.04,
+    0.04,
+    0.04,
+    0.005,
+    0.005,
+    0.005
+  ],
+  "density_feedback": 2.0,
+  "turn_degrees": 7.2,
+  "move_cost": 1.0,
+  "grass_regrowth": 30,
+  "burn_regrowth": 300,
+  "spread_fuel": 0.7,
+  "spread_bare": 0.3,
+  "fire_death_prob": 0.85,
+  "smooth_window": 20,
+  "recovery_band": 0.2,
+  "recovery_dwell": 30,
+  "capacity_guard": 15000,
+  "fire_radius": 12,
+  "sense_radius": 3,
+  "birth_energy_factor": 2.0,
+  "own_prey_preference": 4.0,
+  "capture_prob": 0.1
+}

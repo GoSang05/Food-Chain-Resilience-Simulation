@@ -1,0 +1,15 @@
+{
+  "metric": "mean_postfire_max_relative_deviation in pairs with persistent controls on both sides; lower is less deviation",
+  "valid_pair_n": 19,
+  "excluded_due_to_control_extinction": [
+    17
+  ],
+  "contrast": "original_web minus reduced",
+  "mean": -0.7542279857068773,
+  "bootstrap95percentile_ci": [
+    -1.2321021897559503,
+    -0.35419864676733515
+  ],
+  "bootstrap_seed": 20261207,
+  "interpretation_limit": "different equilibrium states and realized fire area; not isolated feeding-link causality or empirical wildlife inference"
+}

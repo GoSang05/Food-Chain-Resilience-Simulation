@@ -1,0 +1,15 @@
+{
+  "tests": "54 passed",
+  "source_foodweb_links": 14,
+  "reduced_links": 7,
+  "reduced_is_strict_subset": true,
+  "species_same10": true,
+  "all80_trajectories_checked": true,
+  "all_prefire_pairs_identical": true,
+  "all_consumption_edges_allowed": true,
+  "independent_rep0_rerun_exact": true,
+  "archived_model_hash_matches": true,
+  "all26pages_rendered_and_visually_checked": true,
+  "all_notes_present_and_page_bounds_valid": true,
+  "valid_pair_contrast_excludes_only_control_failure17": true
+}

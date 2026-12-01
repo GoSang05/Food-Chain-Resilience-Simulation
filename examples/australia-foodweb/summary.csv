@@ -1,0 +1,3 @@
+network,trials,pre_coexist_n,valid_controls,recovered_n,recovery_rate,all7_survived_n,mean_species_alive,mean_survival_fraction,burned_percent,mean_postfire_deviation,valid_pair_n,additional_losses_vs_control
+reduced,20,20,19,0,0.0,19,6.95,0.9928571428571429,14.959630911188002,1.2868633982071513,19,0.05
+original_web,20,20,20,0,0.0,20,7.0,1.0,15.088427527873893,0.5326354125002741,19,0.0

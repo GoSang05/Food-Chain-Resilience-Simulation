@@ -1,0 +1,243 @@
+{
+  "species": [
+    "koala",
+    "wallaby",
+    "possum",
+    "insect",
+    "dingo",
+    "fox",
+    "kookaburra",
+    "eucalyptus",
+    "understory",
+    "ground"
+  ],
+  "korean_names": [
+    "코알라",
+    "왈라비",
+    "주머니쥐",
+    "초식성 곤충",
+    "딩고",
+    "붉은여우",
+    "쿠카부라",
+    "유칼립투스",
+    "하층식생",
+    "지표식생"
+  ],
+  "source": "user-provided PDF page4 enlarged diagram; topology not independently field-validated",
+  "full_diets": {
+    "koala": [
+      "eucalyptus"
+    ],
+    "wallaby": [
+      "understory",
+      "ground"
+    ],
+    "possum": [
+      "eucalyptus",
+      "understory"
+    ],
+    "insect": [
+      "understory",
+      "ground"
+    ],
+    "dingo": [
+      "koala",
+      "wallaby",
+      "possum"
+    ],
+    "fox": [
+      "possum",
+      "insect"
+    ],
+    "kookaburra": [
+      "possum",
+      "insect"
+    ]
+  },
+  "primary_diets": {
+    "koala": "eucalyptus",
+    "wallaby": "ground",
+    "possum": "understory",
+    "insect": "ground",
+    "dingo": "wallaby",
+    "fox": "possum",
+    "kookaburra": "insect"
+  },
+  "weights": {
+    "False": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "True": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.8
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.8,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.8
+      ],
+      [
+        0.16666666666666666,
+        0.6666666666666666,
+        0.16666666666666666,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.8,
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.2,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "model_sha256": "79727a9561d64eb14516784c0e7cccd915a2c2b39086a418c68713ee18bcc2f5",
+  "algorithm": "version2 shared mechanics; generalized species/diet arrays;3plant types;7animal types",
+  "baseline_only": false
+}
