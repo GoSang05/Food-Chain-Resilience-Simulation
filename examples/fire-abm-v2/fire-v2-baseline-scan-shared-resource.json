@@ -1,0 +1,210 @@
+[
+  {
+    "predator_birth": 0.005,
+    "capture": 0.1,
+    "web": false,
+    "seed": 101,
+    "coexist": false,
+    "end": [
+      0,
+      119,
+      0,
+      46
+    ]
+  },
+  {
+    "predator_birth": 0.005,
+    "capture": 0.1,
+    "web": false,
+    "seed": 202,
+    "coexist": false,
+    "end": [
+      0,
+      88,
+      0,
+      45
+    ]
+  },
+  {
+    "predator_birth": 0.005,
+    "capture": 0.1,
+    "web": true,
+    "seed": 101,
+    "coexist": false,
+    "end": [
+      0,
+      128,
+      17,
+      23
+    ]
+  },
+  {
+    "predator_birth": 0.005,
+    "capture": 0.1,
+    "web": true,
+    "seed": 202,
+    "coexist": false,
+    "end": [
+      0,
+      109,
+      28,
+      17
+    ]
+  },
+  {
+    "predator_birth": 0.005,
+    "capture": 0.2,
+    "web": false,
+    "seed": 101,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "predator_birth": 0.005,
+    "capture": 0.2,
+    "web": false,
+    "seed": 202,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "predator_birth": 0.005,
+    "capture": 0.2,
+    "web": true,
+    "seed": 101,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "predator_birth": 0.005,
+    "capture": 0.2,
+    "web": true,
+    "seed": 202,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "predator_birth": 0.01,
+    "capture": 0.1,
+    "web": false,
+    "seed": 101,
+    "coexist": false,
+    "end": [
+      136,
+      0,
+      37,
+      0
+    ]
+  },
+  {
+    "predator_birth": 0.01,
+    "capture": 0.1,
+    "web": false,
+    "seed": 202,
+    "coexist": false,
+    "end": [
+      0,
+      119,
+      0,
+      42
+    ]
+  },
+  {
+    "predator_birth": 0.01,
+    "capture": 0.1,
+    "web": true,
+    "seed": 101,
+    "coexist": false,
+    "end": [
+      0,
+      111,
+      34,
+      9
+    ]
+  },
+  {
+    "predator_birth": 0.01,
+    "capture": 0.1,
+    "web": true,
+    "seed": 202,
+    "coexist": false,
+    "end": [
+      110,
+      0,
+      11,
+      32
+    ]
+  },
+  {
+    "predator_birth": 0.01,
+    "capture": 0.2,
+    "web": false,
+    "seed": 101,
+    "coexist": false,
+    "end": [
+      236,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "predator_birth": 0.01,
+    "capture": 0.2,
+    "web": false,
+    "seed": 202,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "predator_birth": 0.01,
+    "capture": 0.2,
+    "web": true,
+    "seed": 101,
+    "coexist": false,
+    "end": [
+      236,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "predator_birth": 0.01,
+    "capture": 0.2,
+    "web": true,
+    "seed": 202,
+    "coexist": false,
+    "end": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

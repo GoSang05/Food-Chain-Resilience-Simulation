@@ -1,0 +1,3 @@
+network,valid_controls,survival_mean,burned_percent_mean,recovered_count,recovery_rate,strict_null_return_fraction,mean_postfire_deviation
+simple,20,1.0,13.688965782391389,0,0.0,0.0,0.4434318495448696
+web,20,1.0,15.436370626682045,0,0.0,0.0,0.6282692127219524

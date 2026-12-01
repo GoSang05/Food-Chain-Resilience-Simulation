@@ -1,0 +1,16 @@
+{'predator_birth': 0.005, 'capture': 0.1, 'web': False, 'seed': 101, 'coexist': True, 'end': [94, 81, 22, 26]}
+{'predator_birth': 0.005, 'capture': 0.1, 'web': False, 'seed': 202, 'coexist': True, 'end': [85, 82, 11, 21]}
+{'predator_birth': 0.005, 'capture': 0.1, 'web': True, 'seed': 101, 'coexist': True, 'end': [46, 75, 31, 13]}
+{'predator_birth': 0.005, 'capture': 0.1, 'web': True, 'seed': 202, 'coexist': True, 'end': [62, 60, 20, 27]}
+{'predator_birth': 0.005, 'capture': 0.2, 'web': False, 'seed': 101, 'coexist': False, 'end': [117, 0, 4, 0]}
+{'predator_birth': 0.005, 'capture': 0.2, 'web': False, 'seed': 202, 'coexist': False, 'end': [0, 0, 0, 0]}
+{'predator_birth': 0.005, 'capture': 0.2, 'web': True, 'seed': 101, 'coexist': False, 'end': [0, 0, 0, 0]}
+{'predator_birth': 0.005, 'capture': 0.2, 'web': True, 'seed': 202, 'coexist': False, 'end': [0, 0, 1, 11]}
+{'predator_birth': 0.01, 'capture': 0.1, 'web': False, 'seed': 101, 'coexist': True, 'end': [93, 93, 21, 22]}
+{'predator_birth': 0.01, 'capture': 0.1, 'web': False, 'seed': 202, 'coexist': True, 'end': [96, 84, 14, 12]}
+{'predator_birth': 0.01, 'capture': 0.1, 'web': True, 'seed': 101, 'coexist': True, 'end': [67, 75, 25, 19]}
+{'predator_birth': 0.01, 'capture': 0.1, 'web': True, 'seed': 202, 'coexist': True, 'end': [87, 91, 19, 14]}
+{'predator_birth': 0.01, 'capture': 0.2, 'web': False, 'seed': 101, 'coexist': True, 'end': [88, 115, 18, 4]}
+{'predator_birth': 0.01, 'capture': 0.2, 'web': False, 'seed': 202, 'coexist': False, 'end': [0, 0, 0, 0]}
+{'predator_birth': 0.01, 'capture': 0.2, 'web': True, 'seed': 101, 'coexist': False, 'end': [0, 0, 0, 0]}
+{'predator_birth': 0.01, 'capture': 0.2, 'web': True, 'seed': 202, 'coexist': False, 'end': [0, 0, 0, 0]}

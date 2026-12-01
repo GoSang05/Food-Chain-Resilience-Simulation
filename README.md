@@ -5,6 +5,8 @@
 
 ## 바로 사용할 발표 자료
 
+**산불 전멸 문제를 수정한 v2:** [수정 결과 PPT](presentation/fire-revision-v2/산불_전멸수정_v2.pptx) · [PDF](presentation/fire-revision-v2/산불_전멸수정_v2.pdf) · [규칙·무산불 점검·새20회 검증](fire_abm/README_v2.md). 양쪽 모두 대조군 공존과 산불 후 동물4종 생존20/20을 확인했다. 기존 엄격한 회복 기준은 양쪽 모두 미충족이며, 먹이그물의 회복 우월성을 결론내리지 않았다.
+
 **기존 산불 PDF를 바탕으로 새로 구현한 실험:** [수정 PPT](presentation/fire-revision/산불_먹이망비교_수정본.pptx) · [PDF](presentation/fire-revision/산불_먹이망비교_수정본.pdf) · [알고리즘·실행 설명](fire_abm/README.md). 같은 종 수와 규칙으로 80개 궤도를 실제 계산했다. 이번 설정은 대조군 공존에 실패하고 두 산불군 모두 동물이 소실되어, 회복성의 우열을 판정하지 않았다. 원본의 기대 결론에 맞추어 결과를 선택하지 않았다.
 
 **첨부 PDF 구성을 참고해 보강한 36장 자료:** [PPTX](presentation/comparison/생태계회복_연구와시뮬레이션.pptx) · [PDF](presentation/comparison/생태계회복_연구와시뮬레이션.pdf) · [슬라이드별 자세한 설명](presentation/comparison/슬라이드설명.md). 기본 개념 → 실제 현장 연구 → 알고리즘·코드 구조 → 관측과 예측의 직접 비교 → 차이의 원인 순서다. 본문은 짧게 쓰고 근거와 계산 설명은 노트에 담았다.

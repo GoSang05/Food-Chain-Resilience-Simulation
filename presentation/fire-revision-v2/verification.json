@@ -1,0 +1,16 @@
+{
+  "unit_tests": "50 passed in3.37s",
+  "trajectories": 80,
+  "valid_coexistence_controls": "20/20 in both networks",
+  "animal_species_survival": "4/4 in20/20 in both networks",
+  "recovery_criterion_unchanged": true,
+  "recovered_by_strict_criterion": "0/20 in both networks",
+  "independent_sham_strict_return": "0/20, demonstrates overly stringent path-matching for stochastic trajectories",
+  "all_counts_and_resource_sums_checked": true,
+  "matched_prefire_traces_identical": true,
+  "rep0_exact_rerun_verified": true,
+  "recorded_model_hash_verified": true,
+  "pptx_pdf_pages": 15,
+  "rendered_pages_visually_checked": true,
+  "page_bounds_verified": true
+}

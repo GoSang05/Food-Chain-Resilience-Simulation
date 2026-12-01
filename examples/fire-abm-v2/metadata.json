@@ -1,0 +1,11 @@
+{
+  "model_sha256": "8d907bbad16c898411f8f4f089165a4b31e5222d233e67bad0f8ee94dbff1c9d",
+  "baseline_only": false,
+  "changes": [
+    "local food search",
+    "reproduce only with energy>=2*food gain",
+    "partial dietary preference for original prey",
+    "circular fire perimeter, no immigrant reseeding"
+  ],
+  "recovery_definition": "unchanged relative to v1"
+}
