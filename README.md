@@ -5,6 +5,8 @@
 
 ## 바로 사용할 발표 자료
 
+**기존 산불 PDF를 바탕으로 새로 구현한 실험:** [수정 PPT](presentation/fire-revision/산불_먹이망비교_수정본.pptx) · [PDF](presentation/fire-revision/산불_먹이망비교_수정본.pdf) · [알고리즘·실행 설명](fire_abm/README.md). 같은 종 수와 규칙으로 80개 궤도를 실제 계산했다. 이번 설정은 대조군 공존에 실패하고 두 산불군 모두 동물이 소실되어, 회복성의 우열을 판정하지 않았다. 원본의 기대 결론에 맞추어 결과를 선택하지 않았다.
+
 **첨부 PDF 구성을 참고해 보강한 36장 자료:** [PPTX](presentation/comparison/생태계회복_연구와시뮬레이션.pptx) · [PDF](presentation/comparison/생태계회복_연구와시뮬레이션.pdf) · [슬라이드별 자세한 설명](presentation/comparison/슬라이드설명.md). 기본 개념 → 실제 현장 연구 → 알고리즘·코드 구조 → 관측과 예측의 직접 비교 → 차이의 원인 순서다. 본문은 짧게 쓰고 근거와 계산 설명은 노트에 담았다.
 
 **실제 개체 수와 알고리즘 시뮬레이션의 직접 비교:** [겹쳐 그린 그래프](examples/field-population-fit/figures/01_observed_vs_simulated.png) · [알고리즘과 검증 결과](docs/field_simulation_comparison.md) · [관측/예측 CSV](examples/field-population-fit/observed_vs_simulated.csv). 로지스틱·폭염·관측 홍합 경쟁을 포함한 후보 모형을2010~2020년 자료로 보정하고2021~2024년 개체 수와 비교했다. `python -m foodweb.field_population --output results/new-fit`로 재현한다. 경쟁 모형은 큰 감소·제한된 회복을 나타냈지만 연간 변동과 재감소를 재현하지 못했고, 단순 기준 대비 예측 우월성도 제한적이다.

@@ -1,0 +1,18 @@
+{
+  "seconds": 11.628142595291138,
+  "species": [
+    "H1",
+    "H2",
+    "P1",
+    "P2",
+    "grass"
+  ],
+  "source": "new spatial ABM; user PDF mechanics; not empirical calibration",
+  "source_sha256": "9a50853b558344cf8b5e80c44fe8ece61deaf9ed88cca3abc5a0312f26695381",
+  "initialization": "paired seed, same counts/positions/energy/grass across network and fire/control",
+  "environment": "per-tick fire random field shared; fire footprint may differ because actual grass differs",
+  "recovery": "20-tick causal mean, all5variables within20%, remains until end at least30frames; measured after final fire; no return time assigned to nonrecoveries",
+  "simplification": "abstract2herbivores2predators, 4vs6feedinglinks; no species-specific koala exception; equal diet opportunity, one prey per tick",
+  "fire_difference": "one selected original rule70%fuel30%bare for both networks, bounded8neighbors, hazard85%, regrowth300",
+  "extinction": "zero individuals absorbing; no immigration or reseeding"
+}

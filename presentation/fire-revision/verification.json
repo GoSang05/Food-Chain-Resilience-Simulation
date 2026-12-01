@@ -1,0 +1,14 @@
+{
+  "experimental_trajectories": 80,
+  "replicates_per_network": 20,
+  "all_counts_finite_nonnegative": true,
+  "all_matched_prefire_traces_identical": true,
+  "rerun_rep0_exactly_reproducible": true,
+  "archived_model_hash_matches": true,
+  "pptx_pdf_pages": 29,
+  "all_slides_have_notes": true,
+  "all_shapes_and_pdf_words_within_page": true,
+  "all_pages_rendered_and_visually_checked": true,
+  "recovery_not_identifiable_with_nonpersistent_controls": true,
+  "tests": "47 passed in3.62s"
+}
